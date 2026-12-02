@@ -1,0 +1,12 @@
+title: Pronóstico de velocidad del viento
+author: Universidad del Norte · Programa de Ciencia de Datos
+only_build_toc_files: true
+execute:
+  execute_notebooks: 'off'
+sphinx:
+  config:
+    language: es
+    html_show_copyright: false
+    suppress_warnings: []
+html:
+  use_repository_button: false

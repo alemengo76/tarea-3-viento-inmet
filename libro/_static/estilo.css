@@ -1,0 +1,5 @@
+:root { --pst-color-primary: #15446c; }
+.bd-main .bd-content .bd-article-container { max-width: 54rem; min-width: 0; }
+.cell_output { overflow-x: auto; }
+.cell_output img { max-width: 100%; height: auto; }
+.bd-article h1 { line-height: 1.15; }

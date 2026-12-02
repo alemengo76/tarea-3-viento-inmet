@@ -1,0 +1,11 @@
+format: jb-book
+root: inicio
+chapters:
+  - file: 01-datos
+  - file: 02-eda
+  - file: 03-preprocesamiento
+  - file: 04-entrenamiento
+  - file: 05-validacion
+  - file: 06-resultados
+  - file: 07-api
+  - file: 08-conclusiones

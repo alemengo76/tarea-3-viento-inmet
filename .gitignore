@@ -1,0 +1,4 @@
+libro/_build/
+.venv*/
+__pycache__/
+*.log
